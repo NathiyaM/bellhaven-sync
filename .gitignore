@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.*
+*.env
+.streamlit/secrets.toml
+
+# Local only
+.venv/
+__pycache__/
+backup_*/
+reconcile_before_fixes.py
+~$*

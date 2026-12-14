@@ -1,0 +1,226 @@
+{
+  "UPDATE::0017MN2JYAJBDS8WQZ::name=Bellhaven Willow Creek": {
+    "facility": "Bellhaven Willow Creek",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-13T20:45:44.083769+00:00",
+    "detail": "Updated account 0017MN2JYAJBDS8WQZ",
+    "comment": ""
+  },
+  "CHOW::001U6RW32TY0WSXZZB::bellhavenoftiffin": {
+    "facility": "Bellhaven of Tiffin",
+    "issue": "Wrong parent: billing rule (CHOW)",
+    "decision": "approved",
+    "timestamp": "2026-12-13T20:46:59.652260+00:00",
+    "detail": "Created new account 001E4710A57196592A and linked old account 001U6RW32TY0WSXZZB via chow_current_account",
+    "comment": ""
+  },
+  "CREATE::bellhavenatunionsquare::118unionsquaredr": {
+    "facility": "Bellhaven at Union Square",
+    "issue": "Missing from CRM",
+    "decision": "approved",
+    "timestamp": "2026-12-14T03:46:52.467085+00:00",
+    "detail": "Created account 0015D15BF0599554A5",
+    "comment": ""
+  },
+  "CHOW::001A34WFSUYHCRBLFT::bellhavenofmarietta": {
+    "facility": "Bellhaven of Marietta",
+    "issue": "Wrong parent: billing rule (CHOW)",
+    "decision": "approved",
+    "timestamp": "2026-12-14T03:48:26.410491+00:00",
+    "detail": "Created new account 0013A325043D15EA1E and linked old account 001A34WFSUYHCRBLFT via chow_current_account",
+    "comment": ""
+  },
+  "UPDATE::00191H7JR16471SZ34::name=Bellhaven at Sycamore Ridge": {
+    "facility": "Bellhaven at Sycamore Ridge",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-14T03:49:21.096029+00:00",
+    "detail": "Updated account 00191H7JR16471SZ34",
+    "comment": ""
+  },
+  "UPDATE::001RJ0D7Z5MAZN5HX5::name=Bellhaven Healthcare Centre of Ashland": {
+    "facility": "Bellhaven Healthcare Centre of Ashland",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-14T03:59:43.461096+00:00",
+    "detail": "Updated account 001RJ0D7Z5MAZN5HX5",
+    "comment": ""
+  },
+  "UPDATE::001UKEFGADQ8YCZ4YM::parent_id=0015QAPLGS3FVYEEEM": {
+    "facility": "Bellhaven Meadows of Findlay",
+    "issue": "Wrong parent: move",
+    "decision": "approved",
+    "timestamp": "2026-12-14T03:59:54.103627+00:00",
+    "detail": "Updated account 001UKEFGADQ8YCZ4YM",
+    "comment": ""
+  },
+  "CREATE::bellhavenofbatavia::2000hospitaldr": {
+    "facility": "Bellhaven of Batavia",
+    "issue": "Missing from CRM",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:04.644759+00:00",
+    "detail": "Created account 001D91009F0EC1145E",
+    "comment": ""
+  },
+  "CREATE::bellhavenofcarlisle::640walnutbottomrd": {
+    "facility": "Bellhaven of Carlisle",
+    "issue": "Missing from CRM",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:11.890857+00:00",
+    "detail": "Created account 00113EB3B570F7A7C7",
+    "comment": ""
+  },
+  "UPDATE::001RJU1X4NBWC1Q0G7::name=Bellhaven of Chagrin Falls": {
+    "facility": "Bellhaven of Chagrin Falls",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:26.332734+00:00",
+    "detail": "Updated account 001RJU1X4NBWC1Q0G7",
+    "comment": ""
+  },
+  "UPDATE::0013NUZQHQUEZ8DXEG::name=Bellhaven of Chesterton": {
+    "facility": "Bellhaven of Chesterton",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:33.316090+00:00",
+    "detail": "Updated account 0013NUZQHQUEZ8DXEG",
+    "comment": ""
+  },
+  "DUP::001B7XZAA3AFALS9GP::INTO::001WR41PYNWXCAE2X4": {
+    "facility": "Bellhaven of Kettering",
+    "issue": "Duplicate record",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:41.313707+00:00",
+    "detail": "Updated account 001B7XZAA3AFALS9GP",
+    "comment": ""
+  },
+  "DUP::0016KTS1UAWBRXS09J::INTO::001WR41PYNWXCAE2X4": {
+    "facility": "Bellhaven of Kettering",
+    "issue": "Duplicate record",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:48.775747+00:00",
+    "detail": "Updated account 0016KTS1UAWBRXS09J",
+    "comment": ""
+  },
+  "UPDATE::001WR41PYNWXCAE2X4::name=Bellhaven of Kettering|parent_id=0015QAPLGS3FVYEEEM": {
+    "facility": "Bellhaven of Kettering",
+    "issue": "Wrong parent: move",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:52.877632+00:00",
+    "detail": "Updated account 001WR41PYNWXCAE2X4",
+    "comment": ""
+  },
+  "DUP::001QU150PM4Z15UA71::INTO::001EGU7BMJ942ZTRE6": {
+    "facility": "Bellhaven of Owosso",
+    "issue": "Duplicate record",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:00:56.632279+00:00",
+    "detail": "Updated account 001QU150PM4Z15UA71",
+    "comment": ""
+  },
+  "DUP::001JD2MWRA74LTSN24::INTO::001UELXDAKFRKB8932": {
+    "facility": "Bellhaven of Port Clinton",
+    "issue": "Duplicate record",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:01:01.422531+00:00",
+    "detail": "Updated account 001JD2MWRA74LTSN24",
+    "comment": ""
+  },
+  "UPDATE::001CF3LDWVRGL09P4F::billing_zip=45662": {
+    "facility": "Bellhaven of Portsmouth",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:01:09.495286+00:00",
+    "detail": "Updated account 001CF3LDWVRGL09P4F",
+    "comment": ""
+  },
+  "UPDATE::001H1JMVZWP46D5VUF::name=Bellhaven of Zanesville|parent_id=0015QAPLGS3FVYEEEM": {
+    "facility": "Bellhaven of Zanesville",
+    "issue": "Wrong parent: move",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:01:13.873212+00:00",
+    "detail": "Updated account 001H1JMVZWP46D5VUF",
+    "comment": ""
+  },
+  "UPDATE::001TZCSTBZFM6K5BGN::name=Bellhaven Rehabilitation & Nursing of Grove City": {
+    "facility": "Bellhaven Rehabilitation & Nursing of Grove City",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:01:18.268865+00:00",
+    "detail": "Updated account 001TZCSTBZFM6K5BGN",
+    "comment": ""
+  },
+  "DUP::001BLYF02K97SZLZHH::INTO::001CVBBCSDM7YHN220": {
+    "facility": "Bellhaven Shores of Erie",
+    "issue": "Duplicate record",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:01:22.414755+00:00",
+    "detail": "Updated account 001BLYF02K97SZLZHH",
+    "comment": ""
+  },
+  "UPDATE::0010KJFP601YNTZVDA::name=The Arbors at Bellhaven - Dayton": {
+    "facility": "The Arbors at Bellhaven - Dayton",
+    "issue": "Name or ZIP fix",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:01:31.193682+00:00",
+    "detail": "Updated account 0010KJFP601YNTZVDA",
+    "comment": ""
+  },
+  "DEPARTED::00116ETS45BL7DTQP7": {
+    "facility": "Bellhaven Care Center of Alliance",
+    "issue": "Not on website",
+    "decision": "rejected",
+    "timestamp": "2026-12-14T04:01:59.248873+00:00",
+    "detail": "Rejected by reviewer",
+    "comment": "Needs Review"
+  },
+  "DEPARTED::0016PVXH4B25HWR7QE": {
+    "facility": "Bellhaven of Coldwater",
+    "issue": "Not on website",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:02:16.623149+00:00",
+    "detail": "Updated account 0016PVXH4B25HWR7QE",
+    "comment": "Not listed on Website"
+  },
+  "CHOW_LINK::001SXSF4ELF0Z2LGDM::TO::0017JP8Z1UQ763BVK3": {
+    "facility": "Bellhaven of Sandusky",
+    "issue": "Wrong parent: billing rule (CHOW)",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:02:27.648013+00:00",
+    "detail": "Updated account 001SXSF4ELF0Z2LGDM",
+    "comment": ""
+  },
+  "CREATE::amberlymanor::4390darrowrd": {
+    "facility": "Amberly Manor",
+    "issue": "Missing from CRM",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:02:58.868708+00:00",
+    "detail": "Created account 001288809F9C56499F",
+    "comment": ""
+  },
+  "UPDATE::001LGFPBJY4N9MB6KL::parent_id=0015QAPLGS3FVYEEEM": {
+    "facility": "Bellhaven Crossings of Lima",
+    "issue": "Wrong parent: move",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:03:06.442646+00:00",
+    "detail": "Updated account 001LGFPBJY4N9MB6KL",
+    "comment": ""
+  },
+  "DUP::00159PL81N38KM4FHM::INTO::001U1750VLVJAGG1S5": {
+    "facility": "Bellhaven Gardens of Monroe",
+    "issue": "Duplicate record",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:03:21.114143+00:00",
+    "detail": "Updated account 00159PL81N38KM4FHM",
+    "comment": ""
+  },
+  "DUP::0011AB44D05WLA9HTX::INTO::001U1750VLVJAGG1S5": {
+    "facility": "Bellhaven Gardens of Monroe",
+    "issue": "Duplicate record",
+    "decision": "approved",
+    "timestamp": "2026-12-14T04:03:28.411707+00:00",
+    "detail": "Updated account 0011AB44D05WLA9HTX",
+    "comment": ""
+  }
+}
