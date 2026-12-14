@@ -214,5 +214,13 @@
     "timestamp": "2026-12-14T04:03:28.411707+00:00",
     "detail": "Updated account 0011AB44D05WLA9HTX",
     "comment": ""
+  },
+  "DEPARTED::00116ETS45BL7DTQP7": {
+    "facility": "Bellhaven Care Center of Alliance",
+    "issue": "Not on website",
+    "decision": "rejected",
+    "timestamp": "2026-12-14T04:39:56.455845+00:00",
+    "detail": "Rejected by reviewer",
+    "comment": "Not enough data to confirm whether it was sold or closed"
   }
 }
