@@ -1,0 +1,34 @@
+name: Daily Bellhaven CRM Reconciliation
+on:
+  schedule:
+    - cron: "0 13 * * *" # Runs daily at 05:00 AM PST / 13:00 UTC
+  workflow_dispatch:
+
+# This job only reads the CRM and website. Writes happen in the review app after approval.
+permissions:
+  contents: write # needed to save the proposal queue back to the repository
+
+concurrency:
+  group: daily-reconcile
+
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # decisions.json comes from the checkout. The reviewer commits it after each review,
+      # so items that were already approved or rejected are not proposed again.
+      - name: Refresh website and CRM data and update proposals
+        env:
+          BELLHAVEN_TOKEN: ${{ secrets.BELLHAVEN_TOKEN }}
+        run: python reconcile.py --refresh
+      - name: Save the updated queue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add proposals.json crm_accounts.json web_communities.json
+          git diff --cached --quiet || (git commit -m "Daily reconciliation queue" && git pull --rebase && git push)
