@@ -36,7 +36,7 @@ The first command reads the website and CRM and builds the review queue. The sec
 | `export_excel.py` | Puts the same findings in `bellhaven_data_review.xlsx` |
 | `proposals.json` | The current queue |
 | `decisions.json` | What was approved or rejected. Created by the first decision |
-| `.github/workflows/daily_reconcile.yml` | The daily schedule |
+| `.github/workflows/daily-reconcile.yml` | The daily schedule |
 
 ## How matching works
 
@@ -70,11 +70,13 @@ Street counts most because a facility keeps its address when it is sold and rena
 ## Judgement calls
 
 - **Sandusky:** not on the Bellhaven website, and Millstone Health Partners has an active account at the same address. It has $130,000 in revenue and $5,200 owed, so the old account is only linked to the Millstone one. No new account is needed.
-- **Alliance and Coldwater:** not on the website, with no sign of a sale or closure. They go to Needs Review with a note, so a person can check.
+- **Alliance and Coldwater:** not on the website, with no sign of a sale or closure, so the app proposes Needs Review with a note, not Inactive. Coldwater was approved. Alliance was rejected because there was not enough data to confirm whether it was sold or closed, so it stays Active until someone verifies it.
 - **Kettering:** three active accounts at one address, none under Bellhaven and none with revenue. They tie on every rule, so the account ID decides. The kept account is renamed and moved to Bellhaven.
 - **Care types:** a CRM account holds one care type. Extra ones from the website go in the note when the account is being changed anyway (Findlay). Erie needs no other change, so its extra care type is not recorded.
 - **Ashtabula:** the CRM has a PO Box and the website has a street address. The phone, city and name match, so it counts as correct and the PO Box is kept.
 - **Union Square:** the CRM has a "Union Square Senior Living" in the same city, but its street, phone and owner are different. It is treated as another facility, so a new account is proposed.
+
+**Review result:** 27 proposals approved and 1 rejected (Alliance). Every decision is in `decisions.json`.
 
 ## Safe to run every day
 

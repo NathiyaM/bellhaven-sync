@@ -167,14 +167,6 @@
     "detail": "Updated account 0010KJFP601YNTZVDA",
     "comment": ""
   },
-  "DEPARTED::00116ETS45BL7DTQP7": {
-    "facility": "Bellhaven Care Center of Alliance",
-    "issue": "Not on website",
-    "decision": "rejected",
-    "timestamp": "2026-12-14T04:01:59.248873+00:00",
-    "detail": "Rejected by reviewer",
-    "comment": "Needs Review"
-  },
   "DEPARTED::0016PVXH4B25HWR7QE": {
     "facility": "Bellhaven of Coldwater",
     "issue": "Not on website",

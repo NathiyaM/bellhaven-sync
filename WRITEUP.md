@@ -4,9 +4,9 @@ The scraper reads all 35 communities. Each one is scored against every CRM facil
 
 Billing rule: Marietta and Tiffin have revenue and money owed, so the old account keeps its parent, a new one is created under Bellhaven, and chow_current_account links them. Sandusky also has both, but it is no longer on the Bellhaven website and another company already has an active account at the same address, so I only add the link.
 
-Judgement calls: Alliance and Coldwater are not on the website, but nothing shows they were sold or closed, so I chose Needs Review over Inactive. Kettering has three accounts and no clear winner. I keep one, move it to Bellhaven and mark the other two as duplicates.
+Judgement calls: Alliance and Coldwater are not on the website, but nothing shows they were sold or closed, so the app proposed Needs Review, not Inactive. I approved that for Coldwater and rejected it for Alliance. Kettering has three accounts and no clear winner. I keep one, move it to Bellhaven and mark the other two as duplicates.
 
-Result: I approved 28 and rejected 0 proposals. I rejected none because the evidence supported each change once the matching errors were fixed.
+Result: I approved 27 proposals and rejected 1. I rejected Alliance because I did not have enough data to confirm whether it was sold or closed, so it stays Active until someone verifies it.
 
 HOW I USED AI TOOLS
 
